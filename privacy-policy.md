@@ -1,10 +1,10 @@
 # Privacy Policy — InvestAI
 
-**Last updated: April 28, 2026**
+**Last updated: December 11, 2026**
 
 ## Overview
 
-InvestAI ("the App") is a portfolio tracking application. This policy explains how we handle your data.
+InvestAI ("the App", shown as SurgeAI on the App Store) is a portfolio tracking application. This policy explains how we handle your data.
 
 ---
 
@@ -18,9 +18,15 @@ InvestAI ("the App") is a portfolio tracking application. This policy explains h
 
 **We do NOT collect:**
 - Personal information (name, email, address)
-- Location data
-- Device identifiers
 - Financial account information
+
+The developer does not collect device identifiers or location data. Our advertising partner, Google AdMob, may collect certain data as described under Advertising below.
+
+---
+
+## Advertising
+
+The App shows ads using Google AdMob. Google may collect device identifiers, approximate location (from IP address), ad and app interaction data, and diagnostics to show and measure ads. Where required (for example in the European Economic Area, the United Kingdom and Switzerland), the App asks for your consent before personalised ads are shown, and you can change your choice at any time under Settings > Privacy settings. See [policies.google.com/privacy](https://policies.google.com/privacy) for details on how Google handles data.
 
 ---
 
@@ -34,8 +40,9 @@ The App uses the following third-party services:
 | CoinGecko | Cryptocurrency prices | [coingecko.com/privacy](https://www.coingecko.com/en/privacy) |
 | Finnhub | Financial news | [finnhub.io/privacy](https://finnhub.io/privacy) |
 | Anthropic Claude | AI investment analysis | [anthropic.com/privacy](https://www.anthropic.com/privacy) |
+| Google AdMob | Advertising | [policies.google.com/privacy](https://policies.google.com/privacy) |
 
-These services may collect anonymous usage data per their own privacy policies.
+These services may collect usage data per their own privacy policies.
 
 ---
 
